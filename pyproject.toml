@@ -4,7 +4,12 @@ version = "0.1.0"
 description = ""
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "deepagents>=0.0.5",
+    "langchain-mcp-adapters>=0.1.9",
+    "python-dotenv>=1.1.1",
+    "tavily-python>=0.7.11",
+]
 
 [tool.mypy]
 strict = true
